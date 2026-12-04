@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --navy: #08274a;
+  --copy: #40556a;
+  --teal: #006c70;
+  --line: #cedfe3;
+  font: 100% "Avenir Next", Avenir, system-ui, sans-serif;
+  color: var(--navy);
+  background: #f1f7f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #007b80; outline-offset: 4px; }
+.shell { width: min(100% - 3rem, 73rem); margin-inline: auto; }
+.site-header, .footer { display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; }
+.site-header { min-height: 7rem; border-bottom: 1px solid var(--line); }
+.brand img { display: block; width: clamp(10rem, 22vw, 15rem); height: auto; }
+.nav-link, .footer a { font-weight: 650; text-underline-offset: .25em; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 8vw, 7rem); }
+h1, h2, h3, p { margin: 0; }
+h1 { max-width: 10ch; font-size: clamp(2.8rem, 6vw, 5.25rem); line-height: .99; letter-spacing: -.067em; font-weight: 800; }
+h1 em { font-style: normal; color: var(--teal); }
+.hero-copy p { margin-block: 1.5rem; max-width: 34ch; font-size: 1.16rem; line-height: 1.65; color: var(--copy); }
+.button { display: inline-block; padding: .85rem 1.15rem; border-radius: .55rem; background: var(--navy); color: white; text-decoration: none; font-weight: 700; }
+.button:hover { background: var(--teal); }
+.chat { min-width: 0; border: 1px solid var(--line); border-radius: 1.25rem; background: white; box-shadow: 0 20px 50px #08274a12; scroll-margin-top: 1rem; }
+.chat-heading { display: flex; align-items: center; gap: .65rem; padding: 1rem 1.3rem; border-bottom: 1px solid var(--line); }
+.chat-heading strong, .chat-heading span { display: block; }
+.chat-heading span { font-size: .875rem; color: var(--copy); }
+.chat-body { display: grid; gap: 1rem; align-content: start; min-height: 15rem; padding: 1.3rem; line-height: 1.55; }
+.question { justify-self: end; max-width: 90%; border-radius: .8rem .8rem .2rem .8rem; padding: .75rem .95rem; background: #dff0ef; font-weight: 650; }
+.answer { padding: .9rem; border: 1px solid var(--line); border-radius: .8rem .8rem .8rem .2rem; color: var(--copy); }
+.source { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: .75rem; color: var(--teal); font-size: .875rem; font-weight: 700; }
+.prompts { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0 1.3rem 1.3rem; }
+.prompts button { font: inherit; font-size: .875rem; font-weight: 650; color: var(--navy); background: white; border: 1px solid var(--line); border-radius: 2rem; padding: .55rem .75rem; cursor: pointer; }
+.prompts button:hover, .prompts button[aria-pressed="true"] { background: #dff0ef; border-color: #6fa8aa; }
+.workflow { background: #fff; border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.045em; }
+.workflow ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; padding: 0; margin: 1.75rem 0 0; }
+.workflow li { padding-top: .9rem; border-top: 2px solid #338e90; }
+.workflow h3 { font-size: 1.15rem; }
+.workflow p { margin-top: .5rem; color: var(--copy); line-height: 1.6; }
+.footer { padding-block: 1.4rem; color: var(--copy); }
+@media (max-width: 47rem) {
+  .hero, .workflow ol { grid-template-columns: 1fr; }
+  .site-header { min-height: 5rem; }
+}
+@media (max-width: 24rem) {
+  .shell { width: calc(100% - 2rem); }
+}

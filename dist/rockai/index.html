@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="rockAi helps employees ask questions in plain language and find answers in their company’s internal data.">
+  <meta name="theme-color" content="#eff6f7">
+  <title>rockAi | Access your enterprise data with AI</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/rockai-favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="shell site-header">
+    <a class="brand" href="./" aria-label="rockAi home"><img src="assets/rockai-logo-transparent.png" width="2158" height="729" alt="rockAi. Access your enterprise data with AI"></a>
+    <a class="nav-link" href="#how-it-works">How it works</a>
+  </header>
+  <main>
+    <section class="shell hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">Chat with your <em>company’s data.</em></h1>
+        <p>Ask about internal policies, team guides, and project decisions in plain language. Get an answer drawn from company sources you can open and read.</p>
+        <a class="button" href="#examples">Explore examples</a>
+      </div>
+      <div class="chat" id="examples">
+        <div class="chat-heading"><img src="assets/rockai-icon.png" width="42" height="42" alt=""><div><strong>rockAi</strong><span>Example conversation</span></div></div>
+        <div class="chat-body" aria-live="polite">
+          <p class="question" id="question">What should I do before booking work travel?</p>
+          <div class="answer"><p id="answer">Submit a travel request to your manager before booking. Once approved, use the company booking portal and keep your receipts for reimbursement.</p><p class="source" id="source">Example source · Travel &amp; Expenses Policy</p></div>
+        </div>
+        <div class="prompts" aria-label="Example questions">
+          <button type="button" data-example="travel" aria-pressed="true">Travel policy</button>
+          <button type="button" data-example="project" aria-pressed="false">Project decisions</button>
+          <button type="button" data-example="onboarding" aria-pressed="false">Onboarding</button>
+        </div>
+      </div>
+    </section>
+    <section class="workflow" id="how-it-works">
+      <div class="shell">
+        <h2>From question to source</h2>
+        <ol>
+          <li><h3>Ask in your own words</h3><p>Start with a question you’d ask a colleague. Follow up in the same conversation when you need more detail.</p></li>
+          <li><h3>Search internal sources</h3><p>rockAi looks for relevant passages in connected company documents you have permission to access.</p></li>
+          <li><h3>Read the answer and its sources</h3><p>Get a concise response and see which sources it draws from. Open a cited document to read the full context.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>rockAi by AiGenLabs</span><a href="../">AiGenLabs home</a></footer>
+  <script src="examples.js"></script>
+</body>
+</html>
