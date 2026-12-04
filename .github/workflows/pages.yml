@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Assemble rockAi landing page
+        run: cp -R rockai/website dist/rockai
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
